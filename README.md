@@ -12,5 +12,11 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 ---
 
+## Marketing skills
+
+This repo vendors the 49 marketing skills from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT licensed) under `.claude/skills/`, so they're available as project skills in Claude Code without adding a plugin marketplace. See `.claude/skills/LICENSE-marketing-skills` for the original license.
+
+---
+
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
